@@ -418,6 +418,36 @@ section{
 .about img{
     width: 52vw;
 }
+skills{
+    padding: 10rem 5% 5rem;
+}
+.skills-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+}
+.skills-box{
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin: 0 auto;
+}
+.skills-info{
+    padding: 3rem 2rem;
+}
+.skills-info i{
+    font-size: 5rem;
+}
+.skills-info h4{
+    font-size: 2.8rem;
+    margin: 1.5rem 0;
+}
+.skills-info p{
+        font-size: 1.8rem;
+}
 .contact form{
     flex-direction: column;
 }
