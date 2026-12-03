@@ -212,7 +212,7 @@ section{
 }
 .education-container{
     display: grid;
-    grid-template-rows: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: 1fr;
     align-items: center;
     gap: 2.5rem;
 }
@@ -268,8 +268,8 @@ section{
     color: var(--text-color)
 }
 .skills-container{
-   display: grid;
-    grid-template-rows: repeat(auto-fit, minmax(300px, 1fr));
+    display: grid;
+    grid-template-columns: 1fr;
     align-items: center;
     gap: 2.5rem;
 }
@@ -418,35 +418,34 @@ section{
 .about img{
     width: 52vw;
 }
-skills{
-    padding: 10rem 5% 5rem;
-}
-.skills-container{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+.education-container,
+.skills-container {
+    grid-template-columns: 1fr;
     width: 100%;
+    max-width: 420px;
     margin: 0 auto;
 }
-.skills-box{
+.education-box,
+.skills-box {
     width: 100%;
-    max-width: 380px;
     height: auto;
-    margin: 0 auto;
+    min-height: 320px;
 }
-.skills-info{
+.education-info,
+.skills-info {
     padding: 3rem 2rem;
 }
-.skills-info i{
-    font-size: 5rem;
+.education-info i,
+.skills-info i {
+    font-size: 5.5rem;
 }
-.skills-info h4{
-    font-size: 2.8rem;
-    margin: 1.5rem 0;
+.education-info h4,
+.skills-info h4 {
+    font-size: 3rem;
 }
-.skills-info p{
-        font-size: 1.8rem;
+.education-info p,
+.skills-info p {
+    font-size: 1.8rem;
 }
 .contact form{
     flex-direction: column;
